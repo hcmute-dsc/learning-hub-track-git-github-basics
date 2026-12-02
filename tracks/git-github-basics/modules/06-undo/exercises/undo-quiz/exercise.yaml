@@ -1,0 +1,76 @@
+uid: 01a23675-7faa-7258-b501-2ce96d6c4534
+slug: undo-quiz
+title: "Chọn đúng lệnh sửa sai"
+type: quiz
+difficulty: medium
+lesson: revert-reset-stash
+estimatedMinutes: 15
+authors: [github:TienNHM]
+spec:
+  passScore: 0.7
+  questions:
+    - id: q1
+      type: single
+      prompt: "Bạn sửa hỏng `index.html`, chưa `add`, và muốn quay về bản trong commit gần nhất. Lệnh nào?"
+      options:
+        - "git restore index.html"
+        - "git restore --staged index.html"
+        - "git revert HEAD"
+        - "git commit --amend"
+      answer: 0
+      explanation: "`git restore <file>` ghi đè file bằng bản đã commit. Thay đổi chưa commit sẽ mất hẳn."
+    - id: q2
+      type: single
+      prompt: "Bạn `git add .` lỡ đưa `ghi-chu.txt` vào khu stage. Muốn bỏ nó ra mà không mất nội dung file. Lệnh nào?"
+      options:
+        - "git restore ghi-chu.txt"
+        - "git restore --staged ghi-chu.txt"
+        - "git reset --soft HEAD~1"
+        - "Xóa file rồi tạo lại"
+      answer: 1
+      explanation: "`--staged` chỉ đưa file ra khỏi khu stage, nội dung giữ nguyên."
+    - id: q3
+      type: single
+      prompt: "Commit \"Đổi màu nền\" đã push lên GitHub và cả nhóm đã pull. Giờ muốn bỏ nó. Cách an toàn là gì?"
+      options:
+        - "git commit --amend rồi git push"
+        - "git reset --soft HEAD~1 rồi git push"
+        - "git revert <hash của commit đó> rồi git push"
+        - "Xóa repo trên GitHub và push lại"
+      answer: 2
+      explanation: "Commit đã push thì dùng revert: tạo commit ngược lại, không viết lại lịch sử chung."
+    - id: q4
+      type: single
+      prompt: "Bạn vừa commit, chưa push, thì thấy quên thêm `style.css`. Làm gì?"
+      options:
+        - "git add style.css rồi git commit --amend --no-edit"
+        - "git revert HEAD"
+        - "git stash"
+        - "git restore style.css"
+      answer: 0
+      explanation: "`--amend` thay commit gần nhất bằng commit có thêm những gì trong stage; `--no-edit` giữ lời nhắn."
+    - id: q5
+      type: multiple
+      prompt: "Những lệnh nào viết lại lịch sử, nên chỉ dùng với commit CHƯA push?"
+      options:
+        - "git commit --amend"
+        - "git reset --soft HEAD~1"
+        - "git revert HEAD"
+        - "git stash"
+      answer: [0, 1]
+      explanation: "Amend và reset thay đổi các commit đã có. Revert thêm commit mới; stash không đụng tới commit."
+    - id: q6
+      type: single
+      prompt: "Đang sửa dở trên nhánh, cần chuyển sang `main` sửa lỗi gấp, chưa muốn commit. Lệnh nào?"
+      options:
+        - "git restore ."
+        - "git stash, rồi sau này git stash pop"
+        - "git reset --soft HEAD~1"
+        - "git merge main"
+      answer: 1
+      explanation: "`git stash` cất thay đổi chưa commit để thư mục sạch; `git stash pop` lấy lại khi quay về."
+    - id: q7
+      type: short_text
+      prompt: "Gõ lệnh gỡ 2 commit gần nhất (chưa push) mà vẫn giữ thay đổi trong khu stage."
+      answer: ["git reset --soft HEAD~2", "git reset --soft HEAD~~"]
+      explanation: "`HEAD~2` là lùi 2 commit; `--soft` giữ thay đổi trong khu stage."

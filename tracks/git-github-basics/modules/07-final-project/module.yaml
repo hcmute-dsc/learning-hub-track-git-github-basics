@@ -1,0 +1,8 @@
+uid: 01a23675-7fae-7fd3-8699-48c2764b65d8
+slug: final-project
+title: "Dự án cuối: trang GitHub cá nhân"
+summary: "Làm Profile README trên GitHub theo đúng quy trình nhóm: issue, nhánh, pull request, review, merge."
+lessons:
+  - 01-profile-readme
+exercises:
+  - profile-readme

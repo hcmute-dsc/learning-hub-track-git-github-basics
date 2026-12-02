@@ -1,0 +1,9 @@
+uid: 01a23670-ff80-70da-a16e-5abcd82b3221
+slug: branches
+title: "Nhánh và gộp nhánh"
+summary: "Tạo nhánh để làm việc mới mà không đụng nhánh chính, gộp lại bằng merge, và tự sửa conflict."
+lessons:
+  - 01-branches
+  - 02-merge-conflict
+exercises:
+  - conflict-practice

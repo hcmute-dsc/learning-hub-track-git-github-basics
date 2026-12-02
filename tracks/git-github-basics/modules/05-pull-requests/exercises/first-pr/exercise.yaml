@@ -1,0 +1,22 @@
+uid: 01a23675-7fa7-7d0b-ab6e-dbe5599d70fa
+slug: first-pr
+title: "Pull request đầu tiên, có issue và review"
+type: project
+difficulty: medium
+lesson: review-fork
+estimatedMinutes: 60
+requiresReview: true
+prerequisites:
+  - git-github-basics/github/first-github-repo
+authors: [github:TienNHM]
+spec:
+  deliverable: github_repo_or_pr
+  rubric:
+    - criterion: "Có issue mô tả rõ việc cần làm, và PR liên kết issue bằng Closes #n"
+      weight: 2
+    - criterion: "PR từ một nhánh riêng, mô tả nói làm gì và đã kiểm tra thế nào"
+      weight: 2
+    - criterion: "Có ít nhất một bình luận review trên đúng dòng, và một commit sửa theo bình luận đó"
+      weight: 2
+    - criterion: "PR đã merge, issue tự đóng, lời nhắn commit rõ ràng"
+      weight: 1

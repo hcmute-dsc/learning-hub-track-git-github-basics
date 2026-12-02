@@ -1,0 +1,56 @@
+uid: 01a2366e-6ebb-73cf-8f42-2971e8fba23a
+slug: intro-quiz
+title: "Kiểm tra nhanh: Git, GitHub và git config"
+type: quiz
+difficulty: easy
+lesson: setup-config
+estimatedMinutes: 10
+authors: [github:TienNHM]
+spec:
+  passScore: 0.7
+  questions:
+    - id: q1
+      type: single
+      prompt: "Câu nào đúng về Git và GitHub?"
+      options:
+        - "Git và GitHub là một, chỉ khác tên gọi"
+        - "Git là phần mềm chạy trên máy; GitHub là trang web giữ repo Git trên mạng"
+        - "GitHub chạy trên máy; Git là trang web"
+        - "Phải có mạng thì Git mới chạy được"
+      answer: 1
+      explanation: "Git chạy trên máy, không cần mạng. GitHub là nơi để chia sẻ repo và làm nhóm."
+    - id: q2
+      type: single
+      prompt: "Một commit là gì?"
+      options:
+        - "Lưu một file xuống ổ đĩa, giống Ctrl+S"
+        - "Gửi code lên GitHub"
+        - "Một mốc lưu của cả repo, kèm tác giả, thời gian và lời nhắn"
+        - "Một bản copy thư mục có tên khác"
+      answer: 2
+      explanation: "Commit là điểm lưu trong lịch sử repo. Ctrl+S chỉ lưu file; gửi lên GitHub là việc khác (chương 4)."
+    - id: q3
+      type: multiple
+      prompt: "Những vấn đề nào version control giúp giải quyết?"
+      options:
+        - "Biết dòng nào đã đổi giữa bản chạy được và bản hỏng"
+        - "Hai người cùng sửa một dự án mà không đè bài nhau"
+        - "Biết ai viết phần nào"
+        - "Làm code chạy nhanh hơn"
+      answer: [0, 1, 2]
+      explanation: "Git ghi lại thay đổi, tác giả và cho gộp công việc của nhiều người; nó không làm code nhanh hơn."
+    - id: q4
+      type: single
+      prompt: "`--global` trong `git config --global user.name \"An\"` nghĩa là gì?"
+      options:
+        - "Áp dụng cho mọi repo của bạn trên máy này"
+        - "Gửi tên lên GitHub cho mọi người thấy"
+        - "Chỉ áp dụng cho repo đang đứng"
+        - "Áp dụng cho mọi máy tính của bạn"
+      answer: 0
+      explanation: "Không có `--global` thì chỉ áp dụng cho repo đang đứng. Máy khác thì phải cấu hình lại."
+    - id: q5
+      type: short_text
+      prompt: "Gõ lệnh để xem phiên bản Git đã cài."
+      answer: ["git --version", "git version"]
+      explanation: "`git --version` in ra dạng `git version 2.x`."

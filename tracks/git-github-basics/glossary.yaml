@@ -1,0 +1,229 @@
+# Từ vựng của track (TEACHING.md T1, CONTENT-SPECIFICATION §3.1c).
+# Site tạo tab "Từ vựng" và hộp "Từ mới trong bài" từ file này. Thứ tự không quan trọng.
+
+# Chương 1
+- term: Git
+  meaning: Phần mềm quản lý phiên bản. Nó chạy trên máy bạn và ghi lại mọi mốc thay đổi của một thư mục.
+  example: git --version
+  see: [GitHub, version control]
+
+- term: version control
+  literal: quản lý phiên bản
+  meaning: Cách lưu lại các phiên bản của dự án theo thời gian, để biết ai sửa gì, lúc nào, và quay lại được bản cũ.
+  see: [Git]
+
+- term: GitHub
+  literal: Git + hub (trung tâm) = trung tâm Git
+  meaning: Trang web lưu repo Git trên mạng, cộng thêm công cụ làm nhóm như issue và pull request. Git chạy trên máy bạn; GitHub là nơi chia sẻ.
+  see: [Git, remote]
+
+- term: repository
+  literal: kho chứa
+  meaning: Thư mục mà Git theo dõi lịch sử thay đổi. Hay gọi tắt là repo.
+  see: [init]
+
+- term: commit
+  literal: chốt, cam kết
+  meaning: Một mốc lưu trong lịch sử, gồm ảnh chụp các file, tác giả, thời gian và lời nhắn mô tả.
+  example: git commit -m "Thêm trang chủ"
+  see: [stage]
+
+- term: config
+  expansion: configuration
+  literal: cấu hình
+  meaning: Các thiết lập của Git như tên, email, tên nhánh mặc định. --global là áp dụng cho mọi repo trên máy.
+  example: git config --global user.name "Nguyễn Văn An"
+
+- term: terminal
+  literal: thiết bị đầu cuối
+  meaning: Cửa sổ để gõ lệnh. Trên Windows dùng PowerShell, trên macOS và Linux dùng Terminal.
+
+# Chương 2
+- term: init
+  expansion: initialize
+  literal: khởi tạo
+  meaning: Tạo thư mục ẩn .git, từ đó Git bắt đầu theo dõi thư mục này.
+  example: git init
+  see: [repository]
+
+- term: status
+  literal: tình trạng
+  meaning: Cho biết file nào mới, file nào đã sửa, file nào đang chờ commit.
+  example: git status
+
+- term: working directory
+  literal: thư mục làm việc
+  meaning: Các file bạn đang nhìn thấy và sửa trong editor.
+  see: [stage]
+
+- term: stage
+  literal: sân khấu, khu chờ
+  meaning: Khu gom các thay đổi sẽ đưa vào commit tiếp theo (staging area). Lệnh git add đưa thay đổi vào đây.
+  example: git add index.html
+  see: [commit, working directory]
+
+- term: untracked
+  literal: chưa được theo dõi
+  meaning: File mới mà Git chưa từng lưu. git add để Git bắt đầu theo dõi nó.
+  see: [stage]
+
+- term: modified
+  literal: đã sửa đổi
+  meaning: File Git đang theo dõi, đã bị sửa so với commit gần nhất nhưng chưa add.
+  see: [stage]
+
+- term: log
+  literal: nhật ký
+  meaning: Danh sách các commit, mới nhất ở trên.
+  example: git log --oneline
+
+- term: diff
+  expansion: difference
+  literal: sự khác nhau
+  meaning: Các dòng đã thêm (+) và đã xóa (-) giữa hai phiên bản.
+  example: git diff
+  see: [modified]
+
+- term: hash
+  literal: mã băm
+  meaning: Chuỗi 40 ký tự là tên duy nhất của một commit. Thường chỉ cần 7 ký tự đầu.
+  example: 3f8d654
+  see: [commit]
+
+- term: .gitignore
+  literal: ignore = bỏ qua
+  meaning: File liệt kê những file và thư mục Git không theo dõi, như node_modules/ hay .env.
+  example: node_modules/
+
+# Chương 3
+- term: branch
+  literal: nhánh
+  meaning: Một dòng lịch sử riêng để làm việc mới mà không ảnh hưởng nhánh chính. Thực chất là một cái nhãn trỏ vào một commit.
+  example: git switch -c them-lien-he
+  see: [HEAD, merge]
+
+- term: HEAD
+  literal: đầu
+  meaning: Con trỏ cho biết bạn đang đứng ở nhánh nào, và vì vậy ở commit nào.
+  see: [branch]
+
+- term: switch
+  literal: chuyển
+  meaning: Chuyển sang nhánh khác. -c (create) là tạo nhánh mới rồi chuyển sang.
+  example: git switch main
+  see: [branch]
+
+- term: merge
+  literal: gộp
+  meaning: Đưa các commit của một nhánh vào nhánh đang đứng.
+  example: git merge them-lien-he
+  see: [conflict, fast-forward]
+
+- term: fast-forward
+  literal: tua nhanh
+  meaning: Kiểu merge khi nhánh đích không có commit mới. Git chỉ dời nhãn nhánh lên trước, không tạo commit mới.
+  see: [merge]
+
+- term: conflict
+  literal: xung đột
+  meaning: Hai nhánh sửa cùng một chỗ theo hai cách khác nhau. Git không tự chọn được nên hỏi bạn.
+  see: [merge]
+
+# Chương 4
+- term: remote
+  literal: ở xa
+  meaning: Một bản của repo nằm ở nơi khác, thường là trên GitHub.
+  example: git remote -v
+  see: [origin, push]
+
+- term: origin
+  literal: gốc
+  meaning: Tên mặc định của remote, thường trỏ tới repo của bạn trên GitHub.
+  see: [remote]
+
+- term: push
+  literal: đẩy
+  meaning: Gửi các commit mới trên máy lên remote.
+  example: git push
+  see: [pull]
+
+- term: pull
+  literal: kéo
+  meaning: Lấy commit mới từ remote về và gộp vào nhánh đang đứng.
+  example: git pull
+  see: [push, fetch]
+
+- term: fetch
+  literal: đi lấy về
+  meaning: Tải commit mới từ remote về máy nhưng chưa gộp vào nhánh của bạn.
+  example: git fetch
+  see: [pull]
+
+- term: clone
+  literal: nhân bản
+  meaning: Tải nguyên một repo về máy, kèm toàn bộ lịch sử, và đặt sẵn remote origin.
+  example: git clone https://github.com/hcmute-dsc/learning-hub-track-git-github-basics.git
+  see: [remote]
+
+- term: Markdown
+  literal: mark = đánh dấu
+  meaning: Cách viết văn bản có định dạng bằng ký hiệu đơn giản như # cho tiêu đề, ** cho chữ đậm. README trên GitHub viết bằng Markdown.
+
+- term: README
+  expansion: read me
+  literal: hãy đọc tôi
+  meaning: File giới thiệu repo. GitHub hiện nó ngay dưới danh sách file.
+
+- term: SSH
+  expansion: Secure Shell
+  literal: vỏ an toàn
+  meaning: Một cách đăng nhập với GitHub bằng cặp khóa trên máy, thay cho trình duyệt.
+
+# Chương 5
+- term: issue
+  literal: vấn đề
+  meaning: Một việc cần làm hoặc một lỗi, ghi trên GitHub để cả nhóm theo dõi và bàn.
+  see: [pull request]
+
+- term: pull request
+  literal: yêu cầu kéo, tức đề nghị gộp
+  meaning: Đề nghị gộp một nhánh vào nhánh chính, kèm chỗ để người khác xem và nhận xét. Hay gọi tắt là PR.
+  see: [review, issue]
+
+- term: review
+  literal: xem xét lại
+  meaning: Người khác đọc thay đổi trong PR, góp ý, rồi đồng ý (approve) hoặc yêu cầu sửa.
+  see: [pull request]
+
+- term: fork
+  literal: chỗ rẽ nhánh
+  meaning: Bản sao repo của người khác vào tài khoản của bạn, dùng khi bạn không có quyền push vào repo gốc.
+  see: [pull request]
+
+# Chương 6
+- term: restore
+  literal: khôi phục
+  meaning: Bỏ thay đổi chưa commit của một file. Với --staged thì đưa file ra khỏi khu stage.
+  example: git restore index.html
+
+- term: amend
+  literal: sửa đổi bổ sung
+  meaning: Sửa commit gần nhất (lời nhắn hoặc file) thay vì tạo commit mới.
+  example: git commit --amend -m "Lời nhắn đúng"
+
+- term: revert
+  literal: hoàn lại
+  meaning: Tạo một commit mới làm ngược lại một commit cũ. Lịch sử cũ giữ nguyên, nên an toàn với commit đã push.
+  example: git revert HEAD
+  see: [reset]
+
+- term: reset
+  literal: đặt lại
+  meaning: Dời nhánh về một commit cũ hơn. Với --soft, thay đổi của các commit bị bỏ vẫn nằm lại trong khu stage.
+  example: git reset --soft HEAD~1
+  see: [revert]
+
+- term: stash
+  literal: cất tạm
+  meaning: Cất tạm các thay đổi chưa commit để thư mục sạch, lát sau lấy ra bằng git stash pop.
+  example: git stash
