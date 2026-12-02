@@ -8,7 +8,7 @@
 4. **Review:** nhờ một bạn trong track (hoặc tự làm nếu chưa có ai) để lại ít nhất **một bình luận trên đúng dòng** ở tab **Files changed**. Trên máy, sửa theo bình luận đó, commit, push. Trả lời bình luận và bấm **Resolve conversation**.
 5. **Merge** PR, kiểm tra issue đã tự đóng, rồi `git pull` trên máy và xóa nhánh.
 
-Muốn thử vai người review? Review PR của một bạn khác trong track: nhận xét cụ thể theo bài 2.
+Muốn thử vai người review? Review PR của một bạn khác trong track: nhận xét cụ thể theo [bài 2](../../lessons/02-review-fork.md).
 
 ## Nộp bài
 

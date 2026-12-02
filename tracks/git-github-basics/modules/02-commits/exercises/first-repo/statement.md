@@ -19,6 +19,6 @@ b7c8d9e Thêm .gitignore
 
 ## Tự kiểm tra
 
-Đánh dấu từng mục trong danh sách khi đã làm xong. Bài này không cần nộp; repo sẽ được dùng tiếp ở chương 3 và đưa lên GitHub ở chương 4.
+Đánh dấu từng mục trong danh sách khi đã làm xong. Bài này không cần nộp; repo sẽ được dùng tiếp ở [chương 3](../../../03-branches/lessons/01-branches.md) và đưa lên GitHub ở [chương 4](../../../04-github/lessons/01-push.md).
 
 Kẹt ở bước nào? Đọc lại mục "Khi bị lỗi" của bài tương ứng, rồi nhắn mentor, kể cả nhắn riêng.

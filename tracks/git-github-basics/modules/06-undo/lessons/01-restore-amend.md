@@ -17,7 +17,7 @@ terms: [restore, amend]
 
 Sai là chuyện thường. Git có lệnh cho từng loại sai, và hầu hết đều **an toàn**. Bài này lo hai trường hợp hay gặp nhất: sửa hỏng file mà chưa commit, và commit xong mới thấy sai.
 
-Nhắc lại ba khu vực ở chương 2, vì mỗi lệnh "sửa sai" tác động vào một khu:
+Nhắc lại ba khu vực ở [chương 2](../../02-commits/lessons/01-first-commit.md#3-ba-khu-vực-của-git), vì mỗi lệnh "sửa sai" tác động vào một khu:
 
 ```mermaid
 flowchart LR
@@ -88,7 +88,7 @@ git commit --amend --no-edit
 - `--no-edit`: giữ nguyên lời nhắn cũ.
 - Commit sau khi amend có **hash mới**. Với Git, đây là một commit khác.
 
-**Quy tắc vàng: chỉ amend commit chưa push.** Commit đã push thì người khác có thể đã lấy về. Amend xong push lên sẽ bị từ chối, và cố ép thì làm rối lịch sử của cả nhóm. Commit đã push thì dùng `git revert` ở bài sau.
+**Quy tắc vàng: chỉ amend commit chưa push.** Commit đã push thì người khác có thể đã lấy về. Amend xong push lên sẽ bị từ chối, và cố ép thì làm rối lịch sử của cả nhóm. Commit đã push thì dùng `git revert` ở [bài sau](02-revert-reset-stash.md).
 
 ## 4. Chọn lệnh nào
 
@@ -103,7 +103,7 @@ git commit --amend --no-edit
 
 | Hiểu sai | Thật ra |
 | --- | --- |
-| "`restore` lấy lại được thay đổi chưa commit đã bỏ" | Không. Đã restore là mất. Còn phân vân thì commit trước (hoặc `stash`, bài sau) |
+| "`restore` lấy lại được thay đổi chưa commit đã bỏ" | Không. Đã restore là mất. Còn phân vân thì commit trước (hoặc `stash`, [bài sau](02-revert-reset-stash.md#3-cất-tạm-việc-đang-dở-git-stash)) |
 | "`restore --staged` xóa file" | Chỉ bỏ khỏi khu stage, file vẫn nguyên |
 | "Amend commit đã push cũng được" | Chỉ commit chưa push. Đã push thì `revert` |
 | "Thấy hướng dẫn cũ ghi `git checkout -- file`, `git reset HEAD file`" | Đó là cách cũ cho cùng việc. `restore` mới hơn và rõ nghĩa hơn |
@@ -119,7 +119,7 @@ Lập trình viên dùng `--amend` hằng ngày cho commit trên máy, trước 
 | `error: pathspec 'index.htm' did not match any file(s) known to git` | Sai tên file. Copy tên từ `git status` |
 | `! [rejected] … (non-fast-forward)` sau khi amend | Bạn đã amend một commit đã push. Hỏi mentor trước khi làm gì thêm; **đừng** dùng `push --force` theo hướng dẫn trên mạng |
 | Lỡ `restore` mất thay đổi | Git không giữ bản đó. VS Code có thể còn trong **Timeline** (cột trái, mục Timeline của file) hoặc Ctrl+Z nếu file còn mở |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

@@ -15,7 +15,7 @@ terms: [terminal, config]
 
 # Cài Git và khai báo bạn là ai
 
-Nếu đã làm theo tab **Cài đặt** thì bài này giải thích lại từng lệnh bạn đã gõ. Chưa làm thì làm song song với bài này.
+Nếu đã làm theo tab [**Chuẩn bị máy**](../../../docs/setup.md) thì bài này giải thích lại từng lệnh bạn đã gõ. Chưa làm thì làm song song với bài này.
 
 ## 1. Mở terminal
 
@@ -29,7 +29,7 @@ VS Code cũng có terminal ở trong: menu **Terminal → New Terminal**. Dùng 
 
 ## 2. Cài và kiểm tra Git
 
-Cài theo mục 2 của tab **Cài đặt**, rồi gõ:
+Cài theo [mục 2 của tab **Chuẩn bị máy**](../../../docs/setup.md#2-cài-git), rồi gõ:
 
 ```bash
 git --version
@@ -58,9 +58,9 @@ git config --global user.email "email-github-cua-ban@example.com"
 - `config` là viết tắt của *configuration*, nghĩa là *cấu hình*. `git config` đọc và ghi các thiết lập của Git.
 - `--global` (*toàn cục*): áp dụng cho mọi repo của bạn trên máy này. Không có `--global` thì thiết lập chỉ áp dụng cho repo đang đứng.
 - `user.name`, `user.email`: tên thiết lập, dạng `nhóm.tên`. Giá trị có dấu cách thì phải để trong dấu ngoặc kép.
-- Dùng **email của tài khoản GitHub**. Khi lên GitHub (chương 4), commit sẽ hiện ảnh đại diện của bạn và được tính vào ô xanh trên trang cá nhân.
+- Dùng **email của tài khoản GitHub**. Khi lên GitHub ([chương 4](../../04-github/lessons/01-push.md)), commit sẽ hiện ảnh đại diện của bạn và được tính vào ô xanh trên trang cá nhân.
 
-Không muốn lộ email thật? Tab **Cài đặt**, mục 3, chỉ cách dùng email `…@users.noreply.github.com`.
+Không muốn lộ email thật? [Tab **Chuẩn bị máy**, mục 3](../../../docs/setup.md#3-khai-báo-tên-email-và-nhánh-mặc-định) chỉ cách dùng email `…@users.noreply.github.com`.
 
 ## 4. Đặt tên nhánh mặc định là `main`
 
@@ -68,7 +68,7 @@ Không muốn lộ email thật? Tab **Cài đặt**, mục 3, chỉ cách dùng
 git config --global init.defaultBranch main
 ```
 
-**Đọc hiểu:** repo mới tạo luôn có một nhánh đầu tiên. Bản Git cũ đặt tên nó là `master`; GitHub và hầu hết dự án hiện nay dùng `main`. Lệnh này cho hai bên trùng tên, đỡ nhầm ở chương 4. Nhánh là gì thì chương 3 giải thích, giờ chỉ cần nhớ "nhánh chính tên là `main`".
+**Đọc hiểu:** repo mới tạo luôn có một nhánh đầu tiên. Bản Git cũ đặt tên nó là `master`; GitHub và hầu hết dự án hiện nay dùng `main`. Lệnh này cho hai bên trùng tên, đỡ nhầm ở [chương 4](../../04-github/lessons/01-push.md). Nhánh là gì thì [chương 3](../../03-branches/lessons/01-branches.md) giải thích, giờ chỉ cần nhớ "nhánh chính tên là `main`".
 
 ## 5. Xem lại cấu hình
 
@@ -88,7 +88,7 @@ init.defaultbranch=main
 
 | Hiểu sai | Thật ra |
 | --- | --- |
-| "Phải nhập mật khẩu GitHub ở đây" | `git config` chỉ ghi tên và email vào commit, không đăng nhập gì. Đăng nhập GitHub là chương 4 |
+| "Phải nhập mật khẩu GitHub ở đây" | `git config` chỉ ghi tên và email vào commit, không đăng nhập gì. Đăng nhập GitHub là [chương 4](../../04-github/lessons/01-push.md) |
 | "Email nào cũng được" | Email khác email GitHub thì GitHub không nhận ra commit là của bạn |
 | "Quên dấu ngoặc kép cũng không sao" | `git config --global user.name Nguyễn Văn An` chỉ lưu chữ "Nguyễn" |
 
@@ -103,7 +103,7 @@ Nhiều người dùng một máy cho cả việc ở trường và ở công ty
 | `git : The term 'git' is not recognized` / `command not found` | Git chưa cài, hoặc cài rồi mà chưa mở lại terminal. Đóng terminal, mở lại |
 | `error: key does not contain a section` | Gõ thiếu dấu chấm: phải là `user.name`, không phải `username` |
 | Tên hiện thành dấu `?` trên Windows | Bỏ qua: GitHub vẫn hiện đúng tiếng Việt. Muốn chắc thì dùng tên không dấu |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

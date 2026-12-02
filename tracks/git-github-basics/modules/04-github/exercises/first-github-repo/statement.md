@@ -1,6 +1,6 @@
 ## Yêu cầu
 
-Đưa repo `portfolio` (chương 2–3) lên GitHub.
+Đưa repo `portfolio` ([chương 2–3](../../../02-commits/lessons/01-first-commit.md)) lên GitHub.
 
 1. Tạo repo **trống, công khai** tên `portfolio` trên GitHub, rồi `git remote add origin …` và `git push -u origin main`.
 2. Viết `README.md` bằng Markdown: tiêu đề, 1–2 câu giới thiệu, danh sách các trang, và ít nhất một link. Commit và push.

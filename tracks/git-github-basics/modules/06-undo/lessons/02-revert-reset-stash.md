@@ -140,11 +140,11 @@ Khi bản đang chạy có lỗi do một PR vừa merge, nhóm thường **reve
 
 | Lỗi | Cách sửa |
 | --- | --- |
-| Revert báo `CONFLICT` | Commit sau đó đã sửa cùng dòng. Sửa như chương 3 rồi `git revert --continue`; hoặc `git revert --abort` để hủy |
+| Revert báo `CONFLICT` | Commit sau đó đã sửa cùng dòng. Sửa như [chương 3](../../03-branches/lessons/02-merge-conflict.md#5-sửa-conflict) rồi `git revert --continue`; hoặc `git revert --abort` để hủy |
 | `No stash entries found.` khi `pop` | Không có gì đang cất. Kiểm tra bằng `git stash list` |
-| `stash pop` báo conflict | File đã đổi từ lúc cất. Sửa conflict như chương 3; stash vẫn còn trong ngăn, xóa bằng `git stash drop` khi xong |
+| `stash pop` báo conflict | File đã đổi từ lúc cất. Sửa conflict như [chương 3](../../03-branches/lessons/02-merge-conflict.md#5-sửa-conflict); stash vẫn còn trong ngăn, xóa bằng `git stash drop` khi xong |
 | Lỡ reset mà muốn quay lại | `git reflog` liệt kê mọi vị trí HEAD từng đứng. Nhắn mentor kèm kết quả lệnh này, đừng thử lung tung |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

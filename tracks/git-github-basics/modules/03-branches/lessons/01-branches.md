@@ -23,7 +23,7 @@ Bạn muốn thử thêm trang "Liên hệ" cho `portfolio`, nhưng không chắ
 
 **HEAD** (*đầu*) là một con trỏ nữa, cho biết **bạn đang đứng ở nhánh nào**. Commit mới luôn được tạo nối tiếp chỗ HEAD đang trỏ.
 
-Repo `portfolio` sau chương 2 trông như sau (rút gọn còn 3 commit):
+Repo `portfolio` sau [chương 2](../../02-commits/lessons/01-first-commit.md) trông như sau (rút gọn còn 3 commit):
 
 ```mermaid
 gitGraph
@@ -121,16 +121,16 @@ Mở thư mục `portfolio`: **`contact.html` không còn**. Đừng hoảng. Kh
 
 ## 7. Ngoài thực tế
 
-Ở công ty và trong CLB, **không ai commit thẳng lên `main`**. Mỗi việc (một tính năng, một lỗi) có nhánh riêng, thường đặt tên theo việc và số issue như `feat/12-trang-lien-he`. Làm xong thì gộp vào `main` qua pull request (chương 5). Nhờ vậy `main` lúc nào cũng chạy được, và năm người làm năm việc cùng lúc không giẫm chân nhau.
+Ở công ty và trong CLB, **không ai commit thẳng lên `main`**. Mỗi việc (một tính năng, một lỗi) có nhánh riêng, thường đặt tên theo việc và số issue như `feat/12-trang-lien-he`. Làm xong thì gộp vào `main` qua pull request ([chương 5](../../05-pull-requests/lessons/01-issue-pr.md)). Nhờ vậy `main` lúc nào cũng chạy được, và năm người làm năm việc cùng lúc không giẫm chân nhau.
 
 ## 8. Khi bị lỗi
 
 | Lỗi | Cách sửa |
 | --- | --- |
-| `error: Your local changes to the following files would be overwritten by checkout` | Bạn có thay đổi chưa commit. Commit nó trước, rồi mới `switch` (chương 6 dạy cách cất tạm) |
+| `error: Your local changes to the following files would be overwritten by checkout` | Bạn có thay đổi chưa commit. Commit nó trước, rồi mới `switch` ([chương 6](../../06-undo/lessons/02-revert-reset-stash.md#3-cất-tạm-việc-đang-dở-git-stash) dạy cách cất tạm) |
 | `fatal: a branch named 'them-lien-he' already exists` | Nhánh đã có. Bỏ `-c`: `git switch them-lien-he` |
 | `fatal: invalid reference` | Gõ sai tên nhánh. Xem tên đúng bằng `git branch` |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

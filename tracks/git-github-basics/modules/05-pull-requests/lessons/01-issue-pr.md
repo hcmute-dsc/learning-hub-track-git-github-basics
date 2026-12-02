@@ -15,7 +15,7 @@ terms: [issue, pull request]
 
 # Issue và pull request
 
-Chương 3 bạn tạo nhánh rồi merge trên máy. Khi làm nhóm, người ta không merge thẳng như vậy: họ mở **pull request** để người khác xem trước. Bài này đi đủ một vòng trên repo `portfolio` của chính bạn.
+[Chương 3](../../03-branches/lessons/01-branches.md) bạn tạo nhánh rồi merge trên máy. Khi làm nhóm, người ta không merge thẳng như vậy: họ mở **pull request** để người khác xem trước. Bài này đi đủ một vòng trên repo `portfolio` của chính bạn.
 
 ## 1. Vòng làm việc nhóm
 
@@ -29,7 +29,7 @@ flowchart LR
   M --> L["git pull<br/>trên máy"]
 ```
 
-Mỗi ô là một bước, mũi tên là thứ tự. Bài này làm mọi bước, trừ review (bài sau).
+Mỗi ô là một bước, mũi tên là thứ tự. Bài này làm mọi bước, trừ review ([bài sau](02-review-fork.md)).
 
 ## 2. Ghi việc bằng issue
 
@@ -93,7 +93,7 @@ Bấm **Create pull request**.
 **Đọc hiểu:**
 
 - `Closes #1`: khi PR được merge, GitHub **tự đóng** issue #1. Dùng được `Fixes #1`, `Resolves #1` với cùng tác dụng.
-- Tab **Files changed** của PR hiện đúng diff bạn đã học ở chương 2. Người review đọc ở đây.
+- Tab **Files changed** của PR hiện đúng diff bạn đã học ở [chương 2](../../02-commits/lessons/02-log-diff.md). Người review đọc ở đây.
 
 ## 5. Merge trên GitHub
 
@@ -138,9 +138,9 @@ git branch -d them-trang-du-an
 | Lỗi | Cách sửa |
 | --- | --- |
 | Không thấy nút **Compare & pull request** | Nhánh chưa push. Chạy `git push -u origin <tên-nhánh>`, hoặc vào tab **Pull requests → New pull request** và chọn nhánh |
-| PR báo "This branch has conflicts that must be resolved" | Trên máy: `git switch <nhánh>`, `git pull origin main`, sửa conflict như chương 3, commit, `git push` |
+| PR báo "This branch has conflicts that must be resolved" | Trên máy: `git switch <nhánh>`, `git pull origin main`, sửa conflict như [chương 3](../../03-branches/lessons/02-merge-conflict.md#5-sửa-conflict), commit, `git push` |
 | Issue không tự đóng sau merge | Thiếu `Closes #n`, hoặc PR không merge vào nhánh mặc định (`main`). Đóng tay bằng nút **Close issue** |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

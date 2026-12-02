@@ -15,7 +15,7 @@ terms: [log, hash, diff]
 
 # Xem lại lịch sử: log, diff, show
 
-Lưu mốc chỉ có ích khi xem lại được. Bài này dùng repo `portfolio` ở bài trước, đang có 2 commit.
+Lưu mốc chỉ có ích khi xem lại được. Bài này dùng repo `portfolio` ở [bài trước](01-first-commit.md), đang có 2 commit.
 
 ## 1. Danh sách commit: `git log`
 
@@ -41,7 +41,7 @@ Date:   Wed Dec 2 17:05:12 2026 +0700
 
 - `log` nghĩa là *nhật ký*. Commit **mới nhất ở trên**.
 - Mỗi commit có tác giả (lấy từ `git config`), thời gian, lời nhắn.
-- `(HEAD -> main)`: bạn đang đứng ở commit này, trên nhánh `main`. Chương 3 giải thích `HEAD`.
+- `(HEAD -> main)`: bạn đang đứng ở commit này, trên nhánh `main`. [Chương 3](../../03-branches/lessons/01-branches.md) giải thích `HEAD`.
 - Lịch sử dài thì Git mở trình xem từng trang: bấm `Space` để xuống, **`q` để thoát**.
 
 ## 2. Hash: tên của một commit
@@ -59,7 +59,7 @@ git log --oneline
 3f8d654 Thêm trang chủ
 ```
 
-**Đọc hiểu:** `--oneline` (*một dòng*): hash ngắn và lời nhắn. Đây là cách xem nhanh nhất; lời nhắn rõ ràng thì đọc là hiểu dự án đã đi qua những bước nào (bài 3).
+**Đọc hiểu:** `--oneline` (*một dòng*): hash ngắn và lời nhắn. Đây là cách xem nhanh nhất; lời nhắn rõ ràng thì đọc là hiểu dự án đã đi qua những bước nào ([bài 3](03-gitignore-messages.md)).
 
 ## 3. Thay đổi chưa commit: `git diff`
 
@@ -128,15 +128,15 @@ git show 3f8d654
 
 ## 6. Ngoài thực tế
 
-Khi sản phẩm có lỗi, lập trình viên mở `git log --oneline` tìm commit khả nghi, rồi `git show` xem nó đã sửa gì. Trên GitHub, mỗi commit có trang riêng hiện đúng diff này, với dòng thêm màu xanh và dòng xóa màu đỏ. Đó cũng là thứ người review đọc khi xem pull request (chương 5): họ đọc diff, không đọc cả file.
+Khi sản phẩm có lỗi, lập trình viên mở `git log --oneline` tìm commit khả nghi, rồi `git show` xem nó đã sửa gì. Trên GitHub, mỗi commit có trang riêng hiện đúng diff này, với dòng thêm màu xanh và dòng xóa màu đỏ. Đó cũng là thứ người review đọc khi xem pull request ([chương 5](../../05-pull-requests/lessons/01-issue-pr.md)): họ đọc diff, không đọc cả file.
 
 ## 7. Khi bị lỗi
 
 | Lỗi | Cách sửa |
 | --- | --- |
 | `fatal: ambiguous argument '3f8d654'` | Hash đó không có trong repo của bạn. Lấy hash từ `git log --oneline` của chính bạn |
-| Tiếng Việt trong `git log` hiện thành `<E1><BA>…` | Dùng `git --no-pager log --oneline`: in thẳng ra terminal, không qua trình xem từng trang. Hoặc xem lịch sử trên GitHub ở chương 4 |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Tiếng Việt trong `git log` hiện thành `<E1><BA>…` | Dùng `git --no-pager log --oneline`: in thẳng ra terminal, không qua trình xem từng trang. Hoặc xem lịch sử trên GitHub ở [chương 4](../../04-github/lessons/01-push.md) |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

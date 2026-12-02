@@ -118,7 +118,7 @@ Changes to be committed:
 **Đọc hiểu:**
 
 - `git add index.html` đưa file vào khu stage. Dòng `Changes to be committed` (*thay đổi sẽ được commit*) liệt kê những gì đang trên sân khấu.
-- `git add .` (dấu chấm = *thư mục hiện tại*) đưa **mọi** thay đổi vào stage. Tiện, nhưng dễ đưa nhầm file rác; bài 3 dạy `.gitignore` để tránh.
+- `git add .` (dấu chấm = *thư mục hiện tại*) đưa **mọi** thay đổi vào stage. Tiện, nhưng dễ đưa nhầm file rác; [bài 3](03-gitignore-messages.md) dạy `.gitignore` để tránh.
 - Trên Windows có thể thấy `warning: in the working copy of 'index.html', LF will be replaced by CRLF`. Đây là cảnh báo về ký tự xuống dòng giữa Windows và Linux, **không phải lỗi**, bỏ qua được.
 
 ## 6. Bấm máy: `git commit`
@@ -135,7 +135,7 @@ git commit -m "Thêm trang chủ"
 
 **Đọc hiểu:**
 
-- `-m` (*message*, *lời nhắn*): câu mô tả commit, để trong ngoặc kép. Quên `-m` thì Git mở một editor để bạn gõ lời nhắn; xem mục "Khi bị lỗi".
+- `-m` (*message*, *lời nhắn*): câu mô tả commit, để trong ngoặc kép. Quên `-m` thì Git mở một editor để bạn gõ lời nhắn; xem mục ["Khi bị lỗi"](#10-khi-bị-lỗi).
 - `root-commit`: commit đầu tiên của repo (*gốc*).
 - `3f8d654`: 7 ký tự đầu của mã commit. Mã của bạn sẽ khác. Bài sau giải thích.
 - `1 file changed, 1 insertion(+)`: 1 file đổi, thêm 1 dòng.
@@ -183,7 +183,7 @@ stateDiagram-v2
 | --- | --- |
 | "Sửa file rồi commit luôn" | Phải `git add` trước. Commit chỉ lấy những gì trong khu stage |
 | "`add` một lần là Git tự theo dõi mọi thay đổi sau này" | Mỗi lần sửa xong muốn commit đều phải `add` lại |
-| "Chạy `git init` ở mỗi thư mục con" | Chỉ một lần, ở thư mục gốc của dự án. Lỡ `git init` ở thư mục `Users` hay ổ `C:` thì xem "Khi bị lỗi" |
+| "Chạy `git init` ở mỗi thư mục con" | Chỉ một lần, ở thư mục gốc của dự án. Lỡ `git init` ở thư mục `Users` hay ổ `C:` thì xem ["Khi bị lỗi"](#10-khi-bị-lỗi) |
 | "Commit một lần cuối khi làm xong đồ án" | Commit mỗi khi xong một việc nhỏ chạy được. Nhiều mốc nhỏ dễ quay lại hơn một mốc khổng lồ |
 
 ## 9. Ngoài thực tế
@@ -195,10 +195,10 @@ Lập trình viên commit nhiều lần mỗi ngày: sửa xong một lỗi, th�
 | Lỗi | Cách sửa |
 | --- | --- |
 | `fatal: not a git repository` | Bạn đang ở ngoài repo. `cd` vào thư mục `portfolio`, hoặc chạy `git init` nếu chưa |
-| `Author identity unknown` | Chưa khai báo tên, email: chương 1, bài 2 |
+| `Author identity unknown` | Chưa khai báo tên, email: [chương 1, bài 2](../../01-getting-started/lessons/02-setup-config.md) |
 | Quên `-m`, terminal hiện màn hình lạ có dấu `~` (editor Vim) | Gõ `i`, gõ lời nhắn, bấm `Esc`, gõ `:wq` rồi Enter. Lần sau nhớ `-m` |
 | `git status` liệt kê hàng nghìn file lạ | Bạn lỡ `git init` ở thư mục quá lớn (như thư mục người dùng). Xóa thư mục `.git` **ở đó** (không phải trong dự án), rồi `git init` lại đúng chỗ. Không chắc thì hỏi mentor trước khi xóa |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 
