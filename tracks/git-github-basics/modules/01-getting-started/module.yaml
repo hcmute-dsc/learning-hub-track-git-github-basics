@@ -1,0 +1,9 @@
+uid: 01a2366e-6ec0-7b9f-818d-61029afe0a19
+slug: getting-started
+title: "Git là gì và cài đặt"
+summary: "Vì sao cần quản lý phiên bản, Git khác GitHub ở đâu, cài Git và khai báo tên, email."
+lessons:
+  - 01-why-git
+  - 02-setup-config
+exercises:
+  - intro-quiz

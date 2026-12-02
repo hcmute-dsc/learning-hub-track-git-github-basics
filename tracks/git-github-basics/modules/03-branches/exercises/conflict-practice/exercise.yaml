@@ -1,0 +1,16 @@
+uid: 01a23670-ff7e-7f76-a56a-d18da4114cc7
+slug: conflict-practice
+title: "Tự tạo và tự sửa một conflict"
+type: self_check
+difficulty: medium
+lesson: merge-conflict
+estimatedMinutes: 40
+authors: [github:TienNHM]
+spec:
+  checklist:
+    - "Đã tạo một nhánh mới, commit trên đó, rồi merge vào main theo kiểu fast-forward"
+    - "Đã tạo một conflict bằng cách sửa cùng một dòng trên hai nhánh"
+    - "Đã đọc được phần nào là của HEAD, phần nào là của nhánh gộp vào"
+    - "Đã sửa conflict, xóa hết dấu <<<<<<< ======= >>>>>>>, rồi add và commit"
+    - "git log --oneline --graph hiện hai nhánh nhập lại ở commit gộp"
+    - "Đã xóa các nhánh đã gộp bằng git branch -d"

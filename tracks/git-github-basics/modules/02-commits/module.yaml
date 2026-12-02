@@ -1,0 +1,10 @@
+uid: 01a23670-ff7d-7de7-bbe8-5f82ae471478
+slug: commits
+title: "Lưu lịch sử bằng commit"
+summary: "Tạo repo, đưa thay đổi vào khu stage, commit, xem lịch sử và so sánh; bỏ qua file rác bằng .gitignore."
+lessons:
+  - 01-first-commit
+  - 02-log-diff
+  - 03-gitignore-messages
+exercises:
+  - first-repo

@@ -1,0 +1,10 @@
+uid: 01a23675-7fa5-7889-ab1b-29d74ddba34d
+slug: github
+title: "Đưa code lên GitHub"
+summary: "Tạo repo trên GitHub, push code lên, clone và pull về, viết README bằng Markdown; thêm một bài về SSH."
+lessons:
+  - 01-push
+  - 02-clone-pull-readme
+  - 03-ssh
+exercises:
+  - first-github-repo

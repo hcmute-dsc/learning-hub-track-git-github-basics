@@ -1,0 +1,9 @@
+uid: 01a23675-7fac-7834-b42c-f89f6b67694d
+slug: undo
+title: "Sửa sai không sợ mất bài"
+summary: "Bỏ thay đổi chưa commit, sửa commit vừa tạo, hoàn lại commit đã push, gộp lại commit chưa push và cất tạm việc đang dở."
+lessons:
+  - 01-restore-amend
+  - 02-revert-reset-stash
+exercises:
+  - undo-quiz

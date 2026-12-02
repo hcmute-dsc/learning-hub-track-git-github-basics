@@ -1,0 +1,31 @@
+# Track (lộ trình). Đặc tả đầy đủ: CONTENT-SPECIFICATION §3.1
+# https://github.com/hcmute-dsc/learning-hub-docs/blob/main/docs/product/CONTENT-SPECIFICATION.md
+
+# Khóa của track trong database. KHÔNG BAO GIỜ đổi (đổi là mất tiến độ học).
+uid: 01a2363b-fdc4-7b6f-9f3f-ed86a5576a6b
+slug: git-github-basics
+title: "Git và GitHub cơ bản"
+summary: "Cho người chưa từng dùng Git: lưu lịch sử bằng commit, tách nhánh, đưa code lên GitHub, mở pull request và sửa sai mà không sợ mất bài. Học xong thì học tiếp [GitHub Actions cơ bản](/tracks/github-actions-basics) hoặc [Tự động hoá với Discord webhook](/tracks/discord-webhook-automation)."
+language: vi
+level: beginner
+estimatedHours: 13
+tags: [git, github, version-control, pull-request, beginner]
+outcomes:
+  - "Giải thích được repository, commit, staging area và branch, và Git khác GitHub ở đâu"
+  - "Lưu lịch sử dự án bằng commit có lời nhắn rõ ràng, xem lại và so sánh các phiên bản"
+  - "Tạo nhánh, gộp nhánh và tự sửa được conflict"
+  - "Đưa repo lên GitHub, clone, push, pull, và làm việc nhóm qua issue và pull request"
+  - "Sửa sai an toàn bằng restore, amend, revert, reset --soft và stash"
+maintainers: [github:TienNHM]
+license: CC-BY-SA-4.0
+# Thứ tự trên trang danh sách track (nhỏ đứng trước). Học trước discord-webhook-automation (200)
+# và github-actions-basics (310).
+position: 150
+modules:
+  - 01-getting-started
+  - 02-commits
+  - 03-branches
+  - 04-github
+  - 05-pull-requests
+  - 06-undo
+  - 07-final-project

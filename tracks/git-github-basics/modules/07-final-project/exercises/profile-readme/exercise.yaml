@@ -1,0 +1,22 @@
+uid: 01a23675-7fad-7d0f-80bd-8494ed36aab6
+slug: profile-readme
+title: "Dự án cuối: Profile README làm qua pull request"
+type: project
+difficulty: medium
+lesson: profile-readme
+estimatedMinutes: 120
+requiresReview: true
+prerequisites:
+  - git-github-basics/pull-requests/first-pr
+authors: [github:TienNHM]
+spec:
+  deliverable: github_repo_or_pr
+  rubric:
+    - criterion: "Profile README hiện trên trang cá nhân, có giới thiệu, đang học, dự án và liên hệ; Markdown hiện đúng"
+      weight: 3
+    - criterion: "Ít nhất 5 commit, mỗi commit một việc, lời nhắn bắt đầu bằng động từ"
+      weight: 2
+    - criterion: "Ít nhất 2 issue, mỗi issue đóng bằng một PR từ nhánh riêng có Closes #n"
+      weight: 3
+    - criterion: "Có .gitignore; không có thông tin cá nhân nhạy cảm (số điện thoại, MSSV, địa chỉ)"
+      weight: 1

@@ -1,0 +1,16 @@
+uid: 01a23670-ff77-7d6d-9558-4581d0643a0b
+slug: first-repo
+title: "Repo đầu tiên với 4 commit"
+type: self_check
+difficulty: easy
+lesson: gitignore-messages
+estimatedMinutes: 40
+authors: [github:TienNHM]
+spec:
+  checklist:
+    - "Có thư mục portfolio là một repo Git (git status không báo `not a git repository`)"
+    - "Có ít nhất 4 commit, mỗi commit một việc, lời nhắn bắt đầu bằng động từ"
+    - "Có file .gitignore đã commit, và một file .env không hiện trong git status"
+    - "Đã dùng git diff để xem thay đổi trước khi commit ít nhất một lần"
+    - "git status cuối cùng báo `nothing to commit, working tree clean`"
+    - "Giải thích được bằng lời của mình: untracked, modified, staged khác nhau thế nào"

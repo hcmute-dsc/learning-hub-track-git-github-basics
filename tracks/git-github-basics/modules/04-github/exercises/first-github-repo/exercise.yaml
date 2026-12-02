@@ -1,0 +1,22 @@
+uid: 01a23675-7fa1-7ca4-aed5-9f9bb3bdf62d
+slug: first-github-repo
+title: "Đưa portfolio lên GitHub"
+type: project
+difficulty: easy
+lesson: clone-pull-readme
+estimatedMinutes: 45
+requiresReview: true
+prerequisites:
+  - git-github-basics/commits/first-repo
+authors: [github:TienNHM]
+spec:
+  deliverable: github_repo_or_pr
+  rubric:
+    - criterion: "Repo công khai trên GitHub, có đủ lịch sử commit từ máy (không phải upload file)"
+      weight: 2
+    - criterion: "README.md viết bằng Markdown: tiêu đề, giới thiệu, danh sách, ít nhất một link"
+      weight: 2
+    - criterion: "Có ít nhất một commit tạo trên GitHub đã được pull về máy"
+      weight: 1
+    - criterion: "Có .gitignore, không có file rác hay file .env"
+      weight: 1

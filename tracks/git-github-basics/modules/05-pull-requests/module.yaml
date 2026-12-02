@@ -1,0 +1,9 @@
+uid: 01a23675-7fa9-7bd2-9d67-aeb1113bdc5f
+slug: pull-requests
+title: "Pull request và làm việc nhóm"
+summary: "Ghi việc bằng issue, làm trên nhánh, mở pull request, review và merge trên GitHub; khi nào cần fork."
+lessons:
+  - 01-issue-pr
+  - 02-review-fork
+exercises:
+  - first-pr
