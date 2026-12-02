@@ -58,8 +58,8 @@ Fast-forward
 **Đọc hiểu:**
 
 - **Pull** (*kéo*) = tải commit mới từ `origin` **và** gộp vào nhánh đang đứng. Thực chất là hai bước: `fetch` rồi `merge`.
-- `Fast-forward`: giống chương 3, máy không có commit mới nên Git chỉ tua nhãn `main` lên.
-- Nếu cả máy và GitHub đều có commit mới, pull sẽ tạo commit gộp, và có thể gặp conflict. Sửa giống hệt chương 3.
+- `Fast-forward`: giống [chương 3](../../03-branches/lessons/02-merge-conflict.md#1-gộp-nhánh-git-merge), máy không có commit mới nên Git chỉ tua nhãn `main` lên.
+- Nếu cả máy và GitHub đều có commit mới, pull sẽ tạo commit gộp, và có thể gặp conflict. Sửa giống hệt [chương 3](../../03-branches/lessons/02-merge-conflict.md#5-sửa-conflict).
 
 | Lệnh | Tải commit mới về | Gộp vào nhánh của bạn | Dùng khi |
 | --- | --- | --- | --- |
@@ -135,9 +135,9 @@ Ngày đầu vào dự án, bạn clone repo của nhóm. Mỗi sáng, `git pull
 | --- | --- |
 | `fatal: destination path '…' already exists` | Đã có thư mục cùng tên. Clone ở chỗ khác, hoặc `cd` vào thư mục đó và `git pull` |
 | `! [rejected] main -> main (fetch first)` khi push | GitHub có commit máy chưa có. `git pull` trước, rồi `git push` |
-| Pull báo conflict | Sửa như chương 3, bài 2: sửa file, `git add`, `git commit`, rồi `git push` |
+| Pull báo conflict | Sửa như [chương 3, bài 2](../../03-branches/lessons/02-merge-conflict.md#5-sửa-conflict): sửa file, `git add`, `git commit`, rồi `git push` |
 | `There is no tracking information for the current branch` | Nhánh chưa nối với GitHub. Push lần đầu bằng `git push -u origin <tên-nhánh>` |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

@@ -7,7 +7,7 @@
 ## Lỗi hay gặp
 
 - Tạo repo GitHub kèm README rồi push bị `rejected`; người học xóa repo làm lại là cách chấp nhận được.
-- Commit bằng email khác email GitHub nên ảnh đại diện không hiện: nhắc chương 1 bài 2, không trừ điểm.
+- Commit bằng email khác email GitHub nên ảnh đại diện không hiện: nhắc [chương 1 bài 2](../../../01-getting-started/lessons/02-setup-config.md), không trừ điểm.
 - Có `.env` trên GitHub: nhắc rằng nếu file đó có mật khẩu thật thì phải đổi mật khẩu.
 
 ## Góp ý nên tránh

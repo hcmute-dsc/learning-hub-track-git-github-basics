@@ -88,7 +88,7 @@ Quy tắc đơn giản:
 1. **Bắt đầu bằng động từ**: Thêm, Sửa, Xóa, Đổi, Tách.
 2. **Ngắn**: dưới khoảng 70 ký tự, đọc một dòng là hiểu.
 3. **Nói việc đã làm**, không nói file nào (diff đã cho biết file).
-4. **Mỗi commit một việc.** Sửa lỗi và thêm tính năng là hai commit. Nhờ vậy khi cần bỏ một việc, bạn bỏ đúng một commit (chương 6).
+4. **Mỗi commit một việc.** Sửa lỗi và thêm tính năng là hai commit. Nhờ vậy khi cần bỏ một việc, bạn bỏ đúng một commit ([chương 6](../../06-undo/lessons/02-revert-reset-stash.md)).
 
 Tiếng Việt hay tiếng Anh đều được, miễn cả nhóm thống nhất. Nhiều dự án mã nguồn mở dùng tiếng Anh dạng mệnh lệnh: `Add login form`, `Fix send button on mobile`.
 
@@ -111,7 +111,7 @@ Repo mới trên GitHub có ô chọn mẫu `.gitignore` ngay lúc tạo. Ở c�
 | `.gitignore` không có tác dụng | Kiểm tra tên file (không có `.txt`), file nằm ở gốc repo, và file cần bỏ qua chưa từng commit |
 | Lỡ commit `node_modules/` | Thêm vào `.gitignore`, rồi `git rm -r --cached node_modules` và commit. `--cached` chỉ bỏ khỏi Git, không xóa trên máy |
 | Lỡ commit mật khẩu hay token | Đổi nó ngay, rồi nhắn riêng mentor. Đừng ngại: ai cũng từng gặp |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

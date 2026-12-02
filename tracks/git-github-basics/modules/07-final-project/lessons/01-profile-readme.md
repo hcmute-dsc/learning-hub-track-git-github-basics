@@ -28,7 +28,7 @@ Nhà tuyển dụng thực tập và bạn cùng CLB mở trang GitHub của b�
 | --- | --- | --- |
 | Giới thiệu | "Mình là An, sinh viên năm nhất CNTT HCMUTE, thành viên HCMUTE DSC." | `#` tiêu đề, đoạn văn |
 | Đang học | Git, HTML/CSS, SQL | `-` danh sách |
-| Dự án | Link repo `portfolio` từ chương 4 | `[chữ](link)` |
+| Dự án | Link repo `portfolio` từ [chương 4](../../04-github/lessons/01-push.md) | `[chữ](link)` |
 | Liên hệ | Link GitHub, LinkedIn (nếu có) | link |
 
 **Không** ghi số điện thoại, địa chỉ nhà, mã số sinh viên hay email cá nhân lên trang công khai.
@@ -57,13 +57,13 @@ Mỗi issue một nhánh, một PR có `Closes #n`. Tạo repo trên GitHub **c�
 
 | Việc | Lệnh hoặc thao tác | Chương |
 | --- | --- | --- |
-| Lấy repo về máy | `git clone <địa chỉ>` | 4 |
-| Bỏ qua file rác | `.gitignore` | 2 |
-| Bắt đầu một phần | `git switch main`, `git pull`, `git switch -c <nhánh>` | 3, 4 |
-| Lưu mốc | `git add`, `git commit -m "…"` | 2 |
-| Đưa nhánh lên | `git push -u origin <nhánh>` | 4, 5 |
-| Gộp | Pull request, `Closes #n`, Merge | 5 |
-| Sửa sai | `restore`, `--amend`, `revert`, `stash` | 6 |
+| Lấy repo về máy | `git clone <địa chỉ>` | [4](../../04-github/lessons/02-clone-pull-readme.md) |
+| Bỏ qua file rác | `.gitignore` | [2](../../02-commits/lessons/03-gitignore-messages.md) |
+| Bắt đầu một phần | `git switch main`, `git pull`, `git switch -c <nhánh>` | [3](../../03-branches/lessons/01-branches.md), [4](../../04-github/lessons/02-clone-pull-readme.md) |
+| Lưu mốc | `git add`, `git commit -m "…"` | [2](../../02-commits/lessons/01-first-commit.md) |
+| Đưa nhánh lên | `git push -u origin <nhánh>` | [4](../../04-github/lessons/01-push.md), [5](../../05-pull-requests/lessons/01-issue-pr.md) |
+| Gộp | Pull request, `Closes #n`, Merge | [5](../../05-pull-requests/lessons/01-issue-pr.md) |
+| Sửa sai | `restore`, `--amend`, `revert`, `stash` | [6](../../06-undo/lessons/01-restore-amend.md) |
 
 ## 5. Ngoài thực tế
 
@@ -74,8 +74,8 @@ Nhiều bạn trong CLB tìm được thực tập nhờ một trang GitHub gọ
 | Lỗi | Cách sửa |
 | --- | --- |
 | README không hiện trên trang cá nhân | Tên repo phải **trùng chính xác** tên tài khoản (kể cả hoa thường), repo **public**, và file tên đúng `README.md` ở gốc repo |
-| Lỗi khi làm từng bước | Xem mục "Khi bị lỗi" của chương tương ứng ở bảng trên |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khi làm từng bước | Xem mục "Khi bị lỗi" của chương tương ứng ở [bảng trên](#4-ôn-lại) |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

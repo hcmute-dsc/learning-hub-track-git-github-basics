@@ -1,4 +1,4 @@
-Làm các bước dưới đây **một lần**, trước bài học đầu tiên. Mất khoảng 20 phút. Bài 2 của chương 1 giải thích từng lệnh ở đây; chưa hiểu thì cứ làm theo, đọc bài sau.
+Làm các bước dưới đây **một lần**, trước bài học đầu tiên. Mất khoảng 20 phút. [Bài 2 của chương 1](../modules/01-getting-started/lessons/02-setup-config.md) giải thích từng lệnh ở đây; chưa hiểu thì cứ làm theo, đọc bài sau.
 
 ## 1. Chuẩn bị chung
 
@@ -38,7 +38,7 @@ git config --global user.email "email-github-cua-ban@example.com"
 git config --global init.defaultBranch main
 ```
 
-Lệnh thứ ba đặt tên nhánh đầu tiên của repo mới là `main`, giống GitHub (bài chương 3 giải thích nhánh là gì).
+Lệnh thứ ba đặt tên nhánh đầu tiên của repo mới là `main`, giống GitHub ([bài chương 3](../modules/03-branches/lessons/01-branches.md) giải thích nhánh là gì).
 
 Không muốn lộ email thật trong lịch sử công khai? Vào GitHub → **Settings → Emails**, bật **Keep my email addresses private**, rồi dùng email dạng `12345678+ten@users.noreply.github.com` mà trang đó hiện ra.
 
@@ -79,12 +79,12 @@ gh auth login
 | Lỗi | Cách sửa |
 | --- | --- |
 | `git : The term 'git' is not recognized` (Windows) | Đóng hết cửa sổ PowerShell rồi mở lại. Vẫn lỗi thì cài lại Git for Windows bằng file tải về |
-| `git: command not found` (macOS, Linux) | Chạy lại lệnh cài ở mục 2, rồi mở Terminal mới |
-| `winget` không có | Tải Git for Windows bằng link ở mục 2 |
-| `Author identity unknown` khi commit | Chạy hai lệnh `git config` đầu tiên ở mục 3 |
-| `Support for password authentication was removed` khi push | Bạn đã gõ mật khẩu GitHub. Làm lại mục 5 để đăng nhập qua trình duyệt |
+| `git: command not found` (macOS, Linux) | Chạy lại lệnh cài ở [mục 2](#2-cài-git), rồi mở Terminal mới |
+| `winget` không có | Tải Git for Windows bằng link ở [mục 2](#2-cài-git) |
+| `Author identity unknown` khi commit | Chạy hai lệnh `git config` đầu tiên ở [mục 3](#3-khai-báo-tên-email-và-nhánh-mặc-định) |
+| `Support for password authentication was removed` khi push | Bạn đã gõ mật khẩu GitHub. Làm lại [mục 5](#5-đăng-nhập-github-trên-máy-trước-chương-4) để đăng nhập qua trình duyệt |
 | `sudo: apt: command not found` | Máy không phải Ubuntu/Debian. Fedora: `sudo dnf install gh`; bản khác xem [cli.github.com](https://cli.github.com/) |
-| Lỗi khác, hoặc chưa hiểu | Hỏi mentor, xem mục 7 |
+| Lỗi khác, hoặc chưa hiểu | Hỏi mentor, xem [mục 7](#7-hỏi-ở-đâu) |
 
 ## 7. Hỏi ở đâu
 

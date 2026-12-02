@@ -13,7 +13,7 @@ terms: [version control, Git, repository, commit, GitHub]
 
 # Git để làm gì? Git khác GitHub ở đâu
 
-Bài này chưa có lệnh nào. Mục tiêu là hiểu ba chữ **repository**, **commit** và **GitHub** trước khi gõ lệnh ở bài sau.
+Bài này chưa có lệnh nào. Mục tiêu là hiểu ba chữ **repository**, **commit** và **GitHub** trước khi gõ lệnh ở [bài sau](02-setup-config.md).
 
 ## 1. Vấn đề: `do-an-final-v3-sua-lan-cuoi.zip`
 
@@ -65,7 +65,7 @@ Hai chữ này hay bị dùng lẫn, nhưng là hai thứ khác nhau:
 
 **GitHub** (*Git + hub*, nghĩa là *trung tâm Git*) giữ một bản repo của bạn trên mạng. Bạn làm việc và commit trên máy bằng Git, rồi gửi các commit đó lên GitHub để bạn cùng nhóm lấy về. Ngoài GitHub còn có GitLab, Bitbucket; tất cả đều dùng Git ở bên dưới.
 
-Track này đi theo đúng thứ tự đó: chương 2–3 chỉ dùng Git trên máy, chương 4–5 mới lên GitHub.
+Track này đi theo đúng thứ tự đó: [chương 2–3](../../02-commits/lessons/01-first-commit.md) chỉ dùng Git trên máy, [chương 4–5](../../04-github/lessons/01-push.md) mới lên GitHub.
 
 ## 4. Sai lầm thường gặp
 
@@ -84,7 +84,7 @@ Với sinh viên, trang GitHub cá nhân còn là **hồ sơ năng lực**: nhà
 
 ## 6. Khi bị lỗi
 
-Bài này chưa có lệnh. Đọc xong vẫn chưa rõ Git khác GitHub chỗ nào? Hỏi mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu").
+Bài này chưa có lệnh. Đọc xong vẫn chưa rõ Git khác GitHub chỗ nào? Hỏi mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)).
 
 ## Tóm tắt
 

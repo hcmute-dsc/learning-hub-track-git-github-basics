@@ -14,7 +14,7 @@ terms: [SSH]
 
 # (Tùy chọn) Đăng nhập GitHub bằng SSH
 
-**Bài này không bắt buộc.** Cách đăng nhập qua trình duyệt (HTTPS) ở bài 1 đủ dùng cho cả track. Đọc bài này khi bạn gặp hướng dẫn ghi `git@github.com:…`, hoặc khi máy ở phòng lab không mở được trình duyệt để đăng nhập.
+**Bài này không bắt buộc.** Cách đăng nhập qua trình duyệt (HTTPS) ở [bài 1](01-push.md) đủ dùng cho cả track. Đọc bài này khi bạn gặp hướng dẫn ghi `git@github.com:…`, hoặc khi máy ở phòng lab không mở được trình duyệt để đăng nhập.
 
 ## 1. HTTPS và SSH
 
@@ -89,9 +89,9 @@ Máy chủ (VPS) thường kéo code bằng SSH vì không có trình duyệt. M
 
 | Lỗi | Cách sửa |
 | --- | --- |
-| `Permission denied (publickey)` | Chưa dán khóa lên GitHub, dán nhầm file, hoặc dán vào tài khoản khác. Làm lại mục 3 |
+| `Permission denied (publickey)` | Chưa dán khóa lên GitHub, dán nhầm file, hoặc dán vào tài khoản khác. Làm lại [mục 3](#3-dán-khóa-công-khai-lên-github) |
 | `ssh: connect to host github.com port 22: Connection timed out` | Mạng (thường là wifi trường hay công ty) chặn cổng 22. Dùng HTTPS, hoặc hỏi mentor cách dùng cổng 443 |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu"). **Đừng** gửi file khóa riêng cho ai, kể cả mentor |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)). **Đừng** gửi file khóa riêng cho ai, kể cả mentor |
 
 ## Tóm tắt
 

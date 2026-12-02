@@ -1,6 +1,6 @@
 ## Yêu cầu
 
-Làm Profile README trên GitHub, **theo quy trình nhóm** của chương 5.
+Làm Profile README trên GitHub, **theo quy trình nhóm** của [chương 5](../../../05-pull-requests/lessons/01-issue-pr.md).
 
 1. Tạo repo **public** tên **trùng tên tài khoản GitHub** của bạn (có thể tick "Add a README file"), rồi `git clone` về máy.
 2. Thêm `.gitignore` (commit trên nhánh riêng qua PR, hoặc commit đầu tiên trên `main` đều được).

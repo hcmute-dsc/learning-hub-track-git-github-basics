@@ -15,7 +15,7 @@ terms: [merge, fast-forward, conflict]
 
 # Gộp nhánh và sửa conflict
 
-Trang liên hệ ở bài trước đã ổn. Giờ đưa nó vào `main`.
+Trang liên hệ ở [bài trước](01-branches.md) đã ổn. Giờ đưa nó vào `main`.
 
 ## 1. Gộp nhánh: `git merge`
 
@@ -199,7 +199,7 @@ Trong nhóm, conflict hay xảy ra khi hai người sửa cùng một file lớn
 | `error: Merging is not possible because you have unmerged files` | Đang giữa một merge chưa xong. Sửa conflict, `add`, `commit`; hoặc `git merge --abort` |
 | Lỡ commit file còn dấu `<<<<<<<` | Sửa file cho đúng rồi commit thêm một lần |
 | Terminal mở editor Vim khi merge | Lời nhắn đã có sẵn: gõ `:wq` rồi Enter |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 

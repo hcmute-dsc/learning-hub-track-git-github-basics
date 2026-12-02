@@ -17,7 +17,7 @@ terms: [remote, origin, push]
 
 Đến giờ repo `portfolio` chỉ nằm trên máy bạn. Máy hỏng là mất hết, và bạn bè không xem được. Bài này đưa nó lên GitHub.
 
-Cần làm trước: mục 5 "Đăng nhập GitHub trên máy" ở tab **Cài đặt** (macOS, Linux). Windows không cần làm trước.
+Cần làm trước: [mục 5 "Đăng nhập GitHub trên máy"](../../../docs/setup.md#5-đăng-nhập-github-trên-máy-trước-chương-4) ở tab **Chuẩn bị máy** (macOS, Linux). Windows không cần làm trước.
 
 ## 1. Máy bạn và GitHub
 
@@ -33,7 +33,7 @@ flowchart LR
   R -- "git pull" --> L
 ```
 
-Trên GitHub sẽ có **một bản nữa** của repo. Bản đó gọi là **remote** (*ở xa*). Hai bản không tự đồng bộ: bạn **push** (*đẩy*) commit từ máy lên, và **pull** (*kéo*) commit từ GitHub về (bài sau).
+Trên GitHub sẽ có **một bản nữa** của repo. Bản đó gọi là **remote** (*ở xa*). Hai bản không tự đồng bộ: bạn **push** (*đẩy*) commit từ máy lên, và **pull** (*kéo*) commit từ GitHub về ([bài sau](02-clone-pull-readme.md)).
 
 ## 2. Tạo repo trống trên GitHub
 
@@ -74,7 +74,7 @@ git push -u origin main
 **Lần đầu**, Git cần biết bạn là ai trên GitHub:
 
 - **Windows:** hiện cửa sổ **Connect to GitHub**. Bấm **Sign in with your browser**, đăng nhập GitHub trên trình duyệt, bấm nút **Authorize** màu xanh. Quay lại terminal.
-- **macOS, Linux:** nếu đã `gh auth login` ở tab **Cài đặt** thì không hỏi gì.
+- **macOS, Linux:** nếu đã `gh auth login` ở tab [**Chuẩn bị máy**](../../../docs/setup.md#5-đăng-nhập-github-trên-máy-trước-chương-4) thì không hỏi gì.
 
 ```text
 Enumerating objects: 15, done.
@@ -125,7 +125,7 @@ git push
 | `! [rejected] main -> main (fetch first)` | Repo trên GitHub có commit máy bạn chưa có (thường do tạo kèm README). Hỏi mentor cách gộp, hoặc xóa repo GitHub và tạo lại repo trống |
 | `error: src refspec main does not match any` | Nhánh của bạn tên khác, thường là `master`. Xem bằng `git branch`, rồi push đúng tên: `git push -u origin master` |
 | `Repository not found` | Sai tên tài khoản hoặc tên repo trong địa chỉ, hoặc đăng nhập nhầm tài khoản |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu"). Che token nếu ảnh chụp có |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)). Che token nếu ảnh chụp có |
 
 ## Tóm tắt
 

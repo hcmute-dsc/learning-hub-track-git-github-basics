@@ -102,7 +102,7 @@ flowchart LR
 | Không thấy nút **Approve** | Đây là PR của chính bạn; GitHub không cho tự approve |
 | `Permission to … denied` khi push lên repo người khác | Bạn không có quyền. Fork repo đó, đổi `origin` sang bản fork, push lại |
 | Push xong mà PR không có commit mới | Bạn push lên nhánh khác. Kiểm tra `git branch` và tên nhánh ở đầu trang PR |
-| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Cài đặt** → "Hỏi ở đâu") |
+| Lỗi khác, hoặc chưa hiểu | Nhắn mentor, công khai hay **nhắn riêng** đều được (tab **Chuẩn bị máy** → [Hỏi ở đâu](../../../docs/setup.md#7-hỏi-ở-đâu)) |
 
 ## Tóm tắt
 
